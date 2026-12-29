@@ -23,7 +23,7 @@ Beta services have not been tested with a real account yet.
 
 ## Use it at your own risk
 
-Netflix does not allow automated tools and could restrict your account. Other services may have the same rule. The extension reads slowly, stops when a service refuses, and only reads the profile you confirmed.
+Most streaming services do not allow automated tools and could restrict your account. The extension reads slowly, stops when a service refuses, and only reads the profile you confirmed.
 
 CrossWatch Fetcher is not made or approved by these services.
 

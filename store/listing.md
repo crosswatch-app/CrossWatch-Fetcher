@@ -32,7 +32,7 @@ WHAT IT SENDS
 The titles you watch on the services you turn on, when and how far you watched them, and the name of your profile. This goes from your browser to your own CrossWatch and nowhere else. The makers of CrossWatch receive nothing. Passwords and cookies are never sent.
 
 GOOD TO KNOW
-Some streaming services do not allow automated tools and could restrict your account. The extension tells you before you turn a service on. You use this at your own risk.
+Most streaming services do not allow automated tools and could restrict your account. The extension tells you before you turn a service on. You use this at your own risk.
 CrossWatch Fetcher is not made or approved by any streaming service.
 ```
 

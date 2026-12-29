@@ -38,4 +38,6 @@ TEST
 2. Open http://localhost:8787 and finish the first setup.
 3. Open the extension, enter http://localhost:8787 and choose Connect, then Connect in the tab that opens.
 4. Choose a service you have an account for, agree, and allow access.
+
+No test account is included, because the streaming services need a personal account. The connection to CrossWatch can be tested without one.
 ```

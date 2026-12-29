@@ -21,9 +21,11 @@ Only people with the link can find it. You can switch to **Public** later.
 ## Firefox
 
 1. Go to the [developer hub](https://addons.mozilla.org/developers/), open **CrossWatch Fetcher** and choose **Upload New Version**.
-2. Choose **On this site**. Version 0.1.0 was signed for our own use only, so the store starts at 0.1.1.
-3. Upload the Firefox package for desktop Firefox only, answer yes to the question about source code and upload the source package.
-4. Fill in the description and images from [listing.md](listing.md), and the notes from [reviewers.md](reviewers.md).
+2. Mozilla fills in **On your own** by itself. Choose **Change** first and then **On this site**. Versions 0.1.0 and 0.1.1 were signed for our own use only, so the store starts at 0.1.2.
+3. Upload the Firefox package for desktop Firefox only.
+4. Fill in the details from [listing.md](listing.md) and the notes from [reviewers.md](reviewers.md). The category is Photos, Music & Videos and the license is AGPL 3.0.
+5. Answer yes to the question about source code and upload the source package.
+6. Add the version notes, the icon, the images and the homepage on the product page.
 
 ## A new version
 
