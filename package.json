@@ -1,0 +1,18 @@
+{
+  "name": "crosswatch-fetcher",
+  "version": "0.1.0",
+  "description": "Brings your streaming history into your own CrossWatch",
+  "private": true,
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "scripts": {
+    "build": "node build.mjs",
+    "pack": "node pack.mjs",
+    "test": "node --test test/unit/*.test.mjs",
+    "test:browser": "node build.mjs && node --test test/browser/*.test.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "playwright": "1.58.2"
+  }
+}
