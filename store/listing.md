@@ -1,6 +1,6 @@
 # Store listing
 
-The texts to paste into the Chrome Web Store. The Firefox version is handed out by ourselves and has no store page.
+The texts to paste into the Chrome Web Store and Firefox Add-ons.
 
 ## Store page
 
@@ -11,9 +11,11 @@ The texts to paste into the Chrome Web Store. The Firefox version is handed out 
 **Description**
 
 ```
-CrossWatch Fetcher brings what you watch on streaming services into CrossWatch, the app you run yourself to keep your watch history the same everywhere.
+Your streaming history belongs with the rest of what you watch.
 
-You need your own CrossWatch v0.17.5 or newer. The extension does nothing without it.
+CrossWatch Fetcher picks up what you watch on streaming services and brings it into your own CrossWatch. From there it syncs to the trackers and media servers you already use.
+
+Made for CrossWatch, the free and open source app you run yourself.
 Website: https://www.crosswatch.app
 Setup and help: https://wiki.crosswatch.app
 

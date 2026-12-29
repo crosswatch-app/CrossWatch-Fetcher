@@ -9,7 +9,6 @@ import {SERVICES} from "./src/services.js";
 
 const root = dirname(fileURLToPath(import.meta.url)), vendored = join(root, "vendor/uts/services");
 const {version} = JSON.parse(readFileSync(join(root, "package.json"), "utf8"));
-export const FIREFOX = {id:"fetcher@crosswatch.app", updates:"https://www.crosswatch.app/fetcher-firefox.json"};
 const shims = {
   "@apis/ServiceApi":"service-api", "@common/Cache":"cache", "@common/RequestError":"request-error", "@common/Requests":"requests", "@common/ScriptInjector":"script-injector",
   "@common/ScrobbleParser":"scrobble-parser", "@common/Shared":"shared", "@common/Utils":"utils", "@models/Item":"item", "@models/Service":"service", "webextension-polyfill":"polyfill",
@@ -52,7 +51,7 @@ const manifest = (browser, granted) => ({
   content_security_policy:{extension_pages:"script-src 'self'; object-src 'self'"},
   ...(browser === "chrome"
     ? {minimum_chrome_version:"120", background:{service_worker:"background.js"}}
-    : {background:{scripts:["background.js"]}, browser_specific_settings:{gecko:{id:FIREFOX.id, update_url:FIREFOX.updates, strict_min_version:"140.0", data_collection_permissions:{required:["personallyIdentifyingInfo", "websiteContent", "websiteActivity"]}}}}),
+    : {background:{scripts:["background.js"]}, browser_specific_settings:{gecko:{id:"fetcher@crosswatch.app", strict_min_version:"140.0", data_collection_permissions:{required:["personallyIdentifyingInfo", "websiteContent", "websiteActivity"]}}}}),
 });
 
 const messages = text => Object.fromEntries(Object.entries(text).map(([key, message]) => [key, {message}]));

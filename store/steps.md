@@ -10,7 +10,7 @@
 ## Chrome (Edge and Brave can install it too)
 
 1. Go to the [developer dashboard](https://chrome.google.com/webstore/devconsole), pay the one-time fee, turn on 2-step verification and confirm a contact e-mail address. That address is shown in the store.
-2. Choose **New item** and upload `crosswatch-fetcher-chrome-0.1.0.zip`.
+2. Choose **New item** and upload the Chrome package.
 3. Fill in **Store listing** and **Privacy** from [listing.md](listing.md).
 4. Fill in **Test instructions** from [reviewers.md](reviewers.md).
 5. Under **Distribution**, choose **Unlisted**.
@@ -20,15 +20,12 @@ Only people with the link can find it. You can switch to **Public** later.
 
 ## Firefox
 
-1. Go to the [developer hub](https://addons.mozilla.org/developers/) and sign in.
-2. Choose **Submit a New Add-on**, then **On your own**.
-3. Upload `crosswatch-fetcher-firefox-0.1.0.zip`.
-4. When it asks for source code, answer yes and upload `crosswatch-fetcher-source-0.1.0.zip`.
-5. Paste the notes from [reviewers.md](reviewers.md).
-6. Download the signed file and name it `crosswatch-fetcher-firefox-0.1.0.xpi`. Add it to a GitHub release with the tag `v0.1.0`.
-7. Put `store/packages/fetcher-firefox.json` in the `docs` folder of the CrossWatch repository. Firefox looks there for new versions.
+1. Go to the [developer hub](https://addons.mozilla.org/developers/), open **CrossWatch Fetcher** and choose **Upload New Version**.
+2. Choose **On this site**. Version 0.1.0 was signed for our own use only, so the store starts at 0.1.1.
+3. Upload the Firefox package for desktop Firefox only, answer yes to the question about source code and upload the source package.
+4. Fill in the description and images from [listing.md](listing.md), and the notes from [reviewers.md](reviewers.md).
 
 ## A new version
 
-1. Raise `version` in `package.json` and run `npm run pack`.
-2. Upload both packages again and repeat steps 6 and 7 for Firefox. Chrome updates by itself.
+1. Raise `version` in `package.json` and `package-lock.json` and run `npm run pack`.
+2. Upload the packages to both stores. Both browsers update by themselves.

@@ -2,11 +2,11 @@
 /* CrossWatch Fetcher - Packs the extension and its source for the stores */
 /* Copyright (c) 2025-2026 CrossWatch / Cenodude (https://github.com/cenodude/CrossWatch) */
 import {createHash} from "node:crypto";
-import {mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync} from "node:fs";
-import {basename, dirname, join, relative, sep} from "node:path";
+import {mkdirSync, readdirSync, readFileSync, writeFileSync} from "node:fs";
+import {dirname, join, relative, sep} from "node:path";
 import {fileURLToPath} from "node:url";
 import {crc32, deflateRawSync} from "node:zlib";
-import {FIREFOX, run} from "./build.mjs";
+import {run} from "./build.mjs";
 
 const root = dirname(fileURLToPath(import.meta.url)), out = join(root, "store/packages");
 const {version} = JSON.parse(readFileSync(join(root, "package.json"), "utf8"));
@@ -47,7 +47,6 @@ function zip(base, files) {
 }
 
 const built = await run();
-rmSync(out, {recursive:true, force:true});
 mkdirSync(out, {recursive:true});
 const packages = {
   chrome:[join(built, "chrome"), filesIn(join(built, "chrome"))],
@@ -59,4 +58,3 @@ for (const [kind, [base, files]] of Object.entries(packages)) {
   writeFileSync(join(out, name), data);
   console.log(`${name}  ${files.length} files  ${(data.length / 1024).toFixed(0)} KB  sha256 ${createHash("sha256").update(data).digest("hex")}`);
 }
-writeFileSync(join(out, basename(FIREFOX.updates)), `${JSON.stringify({addons:{[FIREFOX.id]:{updates:[{version, update_link:`https://github.com/crosswatch-app/CrossWatch-Fetcher/releases/download/v${version}/crosswatch-fetcher-firefox-${version}.xpi`}]}}}, null, 2)}\n`);
