@@ -27,6 +27,15 @@ Most streaming services do not allow automated tools and could restrict your acc
 
 CrossWatch Fetcher is not made or approved by these services.
 
+## Install
+
+The easiest way is the [Chrome Web Store](https://chromewebstore.google.com/detail/crosswatch-fetcher/iahamlepflhfhdfiikmemgoacmihlmap), also for Edge and Brave. The Firefox store page is still waiting for review.
+
+You can also install it from the files in [packages](packages):
+
+- **Firefox 140 or newer:** download [crosswatch-fetcher-firefox-0.1.1.xpi](https://github.com/crosswatch-app/CrossWatch-Fetcher/raw/main/packages/crosswatch-fetcher-firefox-0.1.1.xpi). Open `about:addons`, choose the gear, then **Install Add-on From File**.
+- **Chrome, Edge, Brave:** download [crosswatch-fetcher-chrome-0.1.2.zip](https://github.com/crosswatch-app/CrossWatch-Fetcher/raw/main/packages/crosswatch-fetcher-chrome-0.1.2.zip) and unpack it. Open `chrome://extensions`, turn on developer mode, choose **Load unpacked** and pick the folder. This version does not update by itself.
+
 ## Connect
 
 1. Open the extension and enter the address of your CrossWatch.
