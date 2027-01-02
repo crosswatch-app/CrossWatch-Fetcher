@@ -29,7 +29,7 @@ CrossWatch Fetcher is not made or approved by these services.
 
 ## Install
 
-The easiest way is the [Chrome Web Store](https://chromewebstore.google.com/detail/crosswatch-fetcher/iahamlepflhfhdfiikmemgoacmihlmap), also for Edge and Brave. The Firefox store page is still waiting for review.
+The easiest way is the [Chrome Web Store](https://chromewebstore.google.com/detail/crosswatch-fetcher/iahamlepflhfhdfiikmemgoacmihlmap), also for Edge and Brave. For Firefox, use [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/crosswatch-fetcher/).
 
 You can also install it from the files in [packages](packages):
 
